@@ -3,7 +3,7 @@
 This is an extension of a cooperative design project at TUM Campus Straubing. I added a life cycle assessment (LCA) and a life cycle cost calculation (LCC) to a biogas plant with a pyrolysis unit.
 
 ## Files
-- `LCA_LCC_Report_Pyrolysis_AD_final.pdf`: the report (24 pages). It covers GWP and LCC and was written before the extra impact categories below.
+- `LCA_LCC_Report_Pyrolysis_AD_final.pdf`: the report (29 pages). It covers GWP, LCC and the extra impact categories below (section 7.4).
 - `LCA_LCC_Pyrolysis_AD_final_v3.xlsx`: the Excel model. It has the inventory, the GWP check, the cost calculation, the NH3 and NOx calculation (sheet NH3_NOx_calc) and the impact results before and after (sheets Impacts_EF31 and Impacts_ReCiPe16).
 
 ## Method
@@ -35,7 +35,7 @@ ReCiPe and EF 3.1 give different GWP (45.9 and 36.5 kg CO2e) because they use di
 
 ## Limits
 This is a screening study. Several inputs are my own assumptions. They are listed in section 9 of the report and in the sheet NH3_NOx_calc.
-- NH3 is an estimate. It uses 70% ammoniacal N in the digestate and a 20% field loss. Published field losses range from about 7% (incorporated within hours) to 41% (average of digestate trials), and one study measured only 43% ammoniacal N in liquid digestate. NH3 could therefore be anywhere from about 0.55 to 1.75 kg per t, and acidification from about 3.9 to 7.6 mol H+ eq.
+- NH3 is an estimate. It uses 70% ammoniacal N in the digestate and a 20% field loss. Published field losses range from about 7% (incorporated within hours) to 41% (average of digestate trials), and one study measured only 43% ammoniacal N in liquid digestate. NH3 could therefore be anywhere from about 0.55 to 1.75 kg per t, and acidification from about 4.0 to 7.6 mol H+ eq.
 - NOx uses 0.10 g per m3 of exhaust (the limit for new biogas engines in Germany) and an exhaust volume that I calculated myself. At the old limit of 0.5 g per m3, NOx would be about 0.33 kg per t.
 - Plant construction, pyrolysis unit emissions and biochar carbon storage are not included.
 - Fossil resource use is very low (EF 0.22 MJ per t). I have not verified it and do not rely on it.
